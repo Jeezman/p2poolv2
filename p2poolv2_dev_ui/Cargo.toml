@@ -1,0 +1,36 @@
+[package]
+name = "p2poolv2_dev_ui"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Local developer UI and multi-node orchestrator for P2Poolv2"
+readme.workspace = true
+homepage.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+axum = { version = "0.8", features = ["ws"] }
+bitcoin = { workspace = true }
+bitcoindrpc = { workspace = true }
+clap = { workspace = true }
+futures = { workspace = true }
+p2poolv2_config = { workspace = true }
+p2poolv2_wallet = { workspace = true }
+reqwest = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tempfile = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true, features = ["process"] }
+toml_edit = "0.25"
+tower-http = { version = "0.7", features = ["fs", "cors"] }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+
+[dev-dependencies]
+http = "1"
+http-body-util = "0.1"
+tower = { workspace = true }

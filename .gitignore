@@ -17,7 +17,12 @@ tools/log_dashboard/last_processed.txt
 config.toml
 !.cargo/config.toml
 config-dev.toml
+config-node*.toml
 config-*-copy.toml
+
+# Dev UI
+p2poolv2_dev_ui/ui/node_modules/
+p2poolv2_dev_ui/ui/dist/
 
 
 spec/**/*pdf
