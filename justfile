@@ -179,3 +179,11 @@ alias dash := dashboard
 [working-directory('docker')]
 dashboard:
     docker compose -f docker-compose.metrics.yml up -d --force-recreate --build
+
+# Build the local Dev UI frontend
+dev-ui-build:
+    npm --prefix p2poolv2_dev_ui/ui run build
+
+# Run the P2Poolv2 Dev UI on 127.0.0.1:47884
+dev-ui *args:
+    cargo run -p p2poolv2_dev_ui -- {{ args }}
